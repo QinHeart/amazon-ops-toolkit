@@ -5,9 +5,8 @@ import tempfile
 from pathlib import Path
 
 
-ROOT = Path(__file__).resolve().parents[1]
-SKILL = ROOT / "skills" / "amazon-ops-weekly-review"
-OUTPUT = ROOT / "prompts" / "运营周报提示词.md"
+SKILL = Path(__file__).resolve().parents[1]
+OUTPUT = SKILL / "运营周报_prompt.md"
 REFERENCE = re.compile(r"\[([^\]]+)\]\(references/([a-z0-9-]+)\.md\)")
 
 
@@ -53,7 +52,6 @@ def build():
         content = embed_reference(SKILL / "references" / (name + ".md"))
         sections.append(f'<a id="ref-{name}"></a>\n\n{content}')
     output = "\n\n".join(sections) + "\n"
-    OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(dir=OUTPUT.parent) as temp_dir:
         draft = Path(temp_dir) / OUTPUT.name
         draft.write_text(output, encoding="utf-8")

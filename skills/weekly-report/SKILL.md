@@ -1,5 +1,5 @@
 ---
-name: amazon-ops-weekly-review
+name: weekly-report
 description: 为指定亚马逊站点和领星负责人生成个人运营周报。运营要求查上周销售、广告和需要关注的变化，或要根据补充信息修订个人周报时，使用领星和 SparkX 做只读分析，交付中文 Markdown。
 ---
 

@@ -1,9 +1,11 @@
 # 亚马逊运营工具箱
 
-团队日常使用的提示词、Skill 和使用示例。
+| 我要做什么 | 使用入口 |
+| --- | --- |
+| 生成运营周报 | [使用 Skill](./skills/weekly-report) · [打开免安装提示词](./skills/weekly-report/运营周报_prompt.md) |
+| 整理 MCF 发货地址 | [打开发货地址整理规则](./skills/mcf-shipping/SKILL.md) |
 
-- **运营周报** · 经常出周报的同事可以使用 [Skill（完整目录）](./skills/amazon-ops-weekly-review)，也可以将[完整版提示词](./prompts/运营周报提示词.md)直接发给 AI。连接领星和 SparkX 后，提供站点和领星负责人姓名即可生成周报。
-- **Skill** · [MCF 发货地址整理](./skills/mcf-shipping/SKILL.md) · 将这份提示词和收件资料一起发给 AI，即可按亚马逊多渠道配送表单整理地址。
+生成周报前，在 AI 对话中连接领星和 SparkX，然后提供站点和领星负责人姓名。
 
 ## 使用许可
 
